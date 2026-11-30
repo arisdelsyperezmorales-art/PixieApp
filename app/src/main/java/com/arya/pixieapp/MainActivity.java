@@ -1,3 +1,10 @@
+/******************************************************************
+Integrantes del equipo
+
+Arisdelsy Pérez Morales (ID: 3470178  Matrícula: 26280175 )
+Tania Yamilet Perdomo Quijano (ID: 3520466  Matrícula: 26280203)
+ ******************************************************************/
+
 package com.arya.pixieapp;
 
 import android.database.Cursor;
