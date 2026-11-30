@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primario">#774D78</color>
+    <color name="secundario">#AF8EB1</color>
+    <color name="terciario">#B7D0CC</color>
+    <color name="cuaternario">#F1E3C4</color>
+    <color name="fondo_lila_claro">#EDE5EF</color>
+    <color name="gris">#BDBDBD</color>
+    <color name="rojo_claro">#C75B68</color>
+</resources>

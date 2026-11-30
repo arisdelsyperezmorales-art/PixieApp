@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">PixieApp</string>
+    <string name="titulo_agenda">Agenda Personal</string>
+    <string name="mis_pasos_hoy">Mis pasos de hoy</string>
+    <string name="pasos_iniciales">0 pasos</string>
+    <string name="regresar">Regresar</string>
+    <string name="agregar_actividad">Agregar nueva actividad</string>
+    <string name="lbl_titulo">Título</string>
+    <string name="nom_act">Nombre de la actividad</string>
+    <string name="lbl_descripcion">Descripción</string>
+    <string name="descripcion">Descripción de la actividad</string>
+    <string name="lbl_fecha">Fecha</string>
+    <string name="fecha">Seleccionar fecha</string>
+    <string name="lbl_hora_inicio">Hora Inicio</string>
+    <string name="lbl_hora_fin">Hora Fin</string>
+    <string name="seleccionar">Seleccionar</string>
+    <string name="lbl_categoria">Categoría</string>
+    <string name="academico">Académico</string>
+    <string name="salud">Salud</string>
+    <string name="entretenimiento">Entretenimiento</string>
+    <string name="hogar">Hogar</string>
+    <string name="creativo">Creativo</string>
+    <string name="otro">Otro</string>
+    <string name="tomar_foto">Tomar foto</string>
+    <string name="agregar_ubi">Agregar Ubicación</string>
+    <string name="vista_previa">Vista previa de la fotografía</string>
+    <string name="crear_act">Crear actividad</string>
+    <string name="borrar">Borrar</string>
+    <string name="nueva_act">Agregar nueva actividad</string>
+    <string name="edit_act">Editar actividad</string>
+    <string name="guardar">Guardar cambios</string>
+    <string name="pasos_denegado">Permiso de pasos denegado</string>
+    <string name="sensor_pasos_no">Sensor de pasos no disponible</string>
+    <string name="elimiar_act">Eliminar actividad</string>
+    <string name="pregunta">¿Estás seguro de que deseas eliminar esta actividad?</string>
+</resources>
